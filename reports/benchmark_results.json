@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-14T16:18:26+00:00",
+  "environment": {
+    "cpu": "Intel64 Family 6 Model 42 Stepping 7, GenuineIntel",
+    "logical_cpus": 4,
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.11.9",
+    "scikit_learn": "1.6.1",
+    "onnxruntime": "1.23.2"
+  },
+  "method": {
+    "model": "v2 RandomForestClassifier",
+    "iterations": 1000,
+    "warmup_iterations": 100,
+    "threads": "sklearn n_jobs=1, ONNX Runtime intra/inter op=1",
+    "timed": "one predict_proba call in process; no HTTP or JSON"
+  },
+  "consistency": {
+    "test_rows": 114,
+    "label_match_rate": 1.0,
+    "max_probability_difference": 6.732952045895857e-07,
+    "tolerance": 0.0001,
+    "within_tolerance": true
+  },
+  "results": {
+    "batch_1": {
+      "sklearn": {
+        "average_ms": 31.75160200001028,
+        "p50_ms": 26.254249999965396,
+        "p95_ms": 65.59762500000943,
+        "throughput_rows_per_s": 31.4944738851185
+      },
+      "onnx": {
+        "average_ms": 0.13076009999986127,
+        "p50_ms": 0.07869999990361976,
+        "p95_ms": 0.21604999992632626,
+        "throughput_rows_per_s": 7647.592805458707
+      }
+    },
+    "batch_100": {
+      "sklearn": {
+        "average_ms": 38.68604370000776,
+        "p50_ms": 31.69984999976805,
+        "p95_ms": 84.54682000019596,
+        "throughput_rows_per_s": 2584.9115193958164
+      },
+      "onnx": {
+        "average_ms": 1.2771508000050744,
+        "p50_ms": 0.8557999999538879,
+        "p95_ms": 3.585764999888851,
+        "throughput_rows_per_s": 78299.28932401928
+      }
+    }
+  }
+}

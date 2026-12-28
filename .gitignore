@@ -1,0 +1,10 @@
+.venv/
+mlmod/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+artifacts/
+.github/modernize/
