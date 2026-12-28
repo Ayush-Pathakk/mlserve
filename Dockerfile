@@ -3,7 +3,7 @@ FROM python:3.11-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
 WORKDIR /srv
 
-COPY requirements.txt constraints.txt ./
+COPY requirements.txt ./
 RUN pip install --only-binary=:all: -r requirements.txt && pip check
 
 COPY app ./app
