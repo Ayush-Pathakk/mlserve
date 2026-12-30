@@ -61,3 +61,20 @@ docker run --rm -p 127.0.0.1:8000:8000 mlserve
 ```
 
 This is a local demo. It has no authentication, and metrics reset on restart. Use one worker and only load your own trusted model artifacts.
+
+## Interactive demo
+
+The Streamlit playground uses the original request schema, model registry, inference and
+metrics services. It trains and exports small, deterministic CPU demo models in a temporary
+directory using the dataset bundled with scikit-learn. No API keys or artifact uploads are
+needed, and each browser session has its own model selection and request counters.
+
+```bash
+python -m pip install -r demo/requirements.txt
+streamlit run demo/app.py
+```
+
+To deploy free on Streamlit Community Cloud, select this public repo, the main branch, and
+`demo/app.py` as the main file (Python 3.11). The saved Windows benchmark and live runtime
+comparison are clearly distinguished. This is an educational model-serving sandbox, not
+a medical tool.
