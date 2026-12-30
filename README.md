@@ -1,5 +1,7 @@
 # MLServe
 
+**[Try the live interactive demo](https://ayush-mlserve.streamlit.app/)** — free, no login required. Explore model switching and real CPU inference in an educational sandbox.
+
 A FastAPI service that serves two scikit-learn models and compares scikit-learn inference with ONNX Runtime.
 
 - v1: Logistic regression.
